@@ -12,15 +12,15 @@ features calculated by Spotify, and does it help to model how the features vary 
 
 - Source: [TidyTuesday, 21 January 2020](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-21),
   collected from the Spotify Web API with the `spotifyr` R package.
-- 32,833 rows (a song in a playlist) and 23 columns: text, categories, dates and numbers.
+- 32833 rows (a song in a playlist) and 23 columns: text, categories, dates and numbers.
 - The raw file is **not** stored in this repository. Notebook 01 downloads it and checks its SHA-256 checksum.
 
-After cleaning, 24,539 unique songs remain (songs that belong to several genres and repeated releases of the
-same song are removed). They are split into a training part (80%, 19,631 songs) and a test part (20%, 4,908 songs).
+After cleaning, 24539 unique songs remain (songs that belong to several genres and repeated releases of the
+same song are removed). They are split into a training part (80%, 19631 songs) and a test part (20%, 4908 songs).
 
 ## Methods
 
-| Stage (CRISP-DM) | What is done |
+| Stage | What is done |
 |---|---|
 | Data preparation | duplicates and ambiguous songs removed, `log10(x + c)` for skewed features, stratified split |
 | Exploration | genre profiles, one-way ANOVA (F and eta squared), correlations, PCA (eigenvalues and loadings) |
@@ -67,9 +67,7 @@ jupyter lab
 ```
 
 Run the notebooks in order, 01 to 04, from the `notebooks` folder. Notebook 05 is a live demo: it trains the two final
-models in about a second and shows the genre probabilities for any test song, for example `predict_song("Paradise City")`. Notebook 01 needs an internet connection
-once, to download the data. All random steps use `random_state=42`, so the results are reproducible.
-Tested with Python 3.11 and 3.13.
+models in about a second and shows the genre probabilities for any test song, for example `predict_song("Paradise City")`. All random steps use `random_state=42`, so the results are reproducible.
 
 ## Data licence
 
