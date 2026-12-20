@@ -51,7 +51,6 @@ notebooks/
   02_exploratory_analysis.ipynb  genre profiles, ANOVA, log transformation, correlations, PCA
   03_gaussian_classifiers.ipynb  GNB, LDA, QDA, a worked example by hand, McNemar test
   04_knn_and_comparison.ipynb    KNN, choice of k, PCA components, final comparison
-  05_live_demo.ipynb             live demo for the presentation: predicts the genre of a chosen test song
 figures/                         all figures used in the report
 results/                         all result tables (CSV)
 data/                            created by notebook 01 (not in git)
@@ -66,8 +65,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-Run the notebooks in order, 01 to 04, from the `notebooks` folder. Notebook 05 is a live demo: it trains the two final
-models in about a second and shows the genre probabilities for any test song, for example `predict_song("Paradise City")`. All random steps use `random_state=42`, so the results are reproducible.
+Run the notebooks in order, 01 to 04, from the `notebooks` folder. All random steps use `random_state=42`, so the results are reproducible.
 
 ## Data licence
 
